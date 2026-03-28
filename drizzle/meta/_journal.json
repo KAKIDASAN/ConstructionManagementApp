@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774326622096,
+      "tag": "0000_even_mac_gargan",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774327015803,
+      "tag": "0001_clammy_archangel",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774516474576,
+      "tag": "0002_famous_major_mapleleaf",
+      "breakpoints": true
+    }
+  ]
+}
